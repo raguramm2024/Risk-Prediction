@@ -1,0 +1,22 @@
+# Python 3.12 compatible
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.0
+joblib==1.4.2
+
+# Web frameworks
+fastapi==0.115.0
+uvicorn==0.30.6
+streamlit==1.38.0
+pydantic==2.7.4
+
+# AI/ML
+langchain==0.2.7
+langchain-core==0.2.43
+langchain-openai==0.1.20
+langchain-community==0.2.7
+langchain-text-splitters==0.2.4
+
+# Utilities
+plotly==5.24.1
+python-dotenv==1.0.1
